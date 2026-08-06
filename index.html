@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AP Equipamentos × V4 · Máquina Comercial</title>
+  <title>AP Equipamentos × V4 · EXECUTAR</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -29,7 +29,7 @@
       position: fixed; top: 0; left: 0; right: 0; height: 5px; z-index: 200;
       background: linear-gradient(90deg, #fff, #ffd0d0);
       transform-origin: left;
-      transform: scaleX(var(--slide-progress, 0.111));
+      transform: scaleX(var(--slide-progress, 0.14));
       transition: transform 0.4s var(--ease);
     }
     .slide-logo { position: absolute; top: 1.25rem; left: 1.5rem; z-index: 10; }
@@ -37,18 +37,13 @@
     .slide-logo-client {
       position: absolute; top: 0.85rem; right: 1.35rem; z-index: 10;
       display: flex; align-items: center; justify-content: center;
-      padding: 0.45rem 0.75rem;
-      border-radius: 14px;
-      background: #fff;
+      padding: 0.45rem 0.75rem; border-radius: 14px; background: #fff;
       border: 1px solid rgba(255,255,255,0.85);
       box-shadow: 0 6px 22px rgba(0,0,0,0.28);
     }
     .slide-logo-client img {
-      height: clamp(30px, 4.4vh, 42px);
-      width: auto;
-      max-width: 190px;
-      display: block;
-      object-fit: contain;
+      height: clamp(28px, 4.2vh, 40px); width: auto; max-width: 180px;
+      display: block; object-fit: contain;
     }
     #capa .slide-logo-client { display: none; }
     .nav-dots { position: fixed; right: 1rem; top: 50%; transform: translateY(-50%); z-index: 100; display: flex; flex-direction: column; gap: 0.5rem; }
@@ -59,7 +54,6 @@
       width: 48px; height: 48px; border-radius: 50%;
       border: 1px solid rgba(255,255,255,0.35); background: rgba(161,15,20,0.55);
       color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center;
-      transition: background 0.2s, border-color 0.2s;
     }
     .nav-arrow:hover:not(:disabled) { background: rgba(255,255,255,0.2); border-color: #fff; }
     .nav-arrow:disabled { opacity: 0.25; cursor: default; }
@@ -90,233 +84,126 @@
     .glass {
       background: rgba(255,255,255,0.14); backdrop-filter: blur(14px);
       border: 1px solid rgba(255,255,255,0.28); border-radius: 22px;
-      padding: clamp(1.25rem, 3vh, 2rem) clamp(1.35rem, 3.5vw, 2rem);
+      padding: clamp(1.15rem, 2.8vh, 1.85rem) clamp(1.25rem, 3.2vw, 1.9rem);
       box-shadow: 0 12px 40px rgba(80, 0, 0, 0.25);
     }
-    .eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #ffe0e0; margin-bottom: 0.6rem; }
+    .eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #ffe0e0; margin-bottom: 0.55rem; }
     h1, h2, h3 { font-family: Outfit, sans-serif; font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: #fff; }
-    h2 { font-size: clamp(1.75rem, 4.2vh, 2.55rem); margin-bottom: 0.55rem; }
-    .gold-line { width: 64px; height: 4px; background: linear-gradient(90deg, #fff, #ffd0d0); border-radius: 2px; margin: 0.55rem 0 1rem; }
-    .lead { font-size: clamp(1.02rem, 1.8vh, 1.18rem); color: var(--muted); max-width: 720px; line-height: 1.55; }
+    h2 { font-size: clamp(1.7rem, 4.1vh, 2.45rem); margin-bottom: 0.5rem; }
+    .gold-line { width: 64px; height: 4px; background: linear-gradient(90deg, #fff, #ffd0d0); border-radius: 2px; margin: 0.5rem 0 0.95rem; }
+    .lead { font-size: clamp(1rem, 1.75vh, 1.15rem); color: var(--muted); max-width: 720px; line-height: 1.55; }
 
-    #capa .inner { text-align: center; max-width: 820px; }
+    #capa .inner { text-align: center; }
     .capa-client-logo {
-      display: inline-flex; align-items: center; justify-content: center;
-      margin: 0 auto 1.5rem;
-      padding: clamp(1.35rem, 3.2vh, 1.85rem) clamp(1.75rem, 4.5vw, 2.75rem);
-      border-radius: 24px;
-      background: #fff;
-      box-shadow:
-        0 16px 48px rgba(0,0,0,0.32),
-        0 0 0 1px rgba(255,255,255,0.35);
+      display: flex; justify-content: center; margin: 0 auto 1.1rem;
+      padding: 0.85rem 1.35rem; border-radius: 18px; background: #fff;
+      box-shadow: 0 10px 36px rgba(0,0,0,0.28); width: fit-content; max-width: 92%;
     }
-    .capa-client-logo img {
-      height: clamp(78px, 14vh, 118px);
-      width: auto;
-      max-width: min(560px, 84vw);
-      object-fit: contain;
-      display: block;
-    }
-    #capa h1 { font-size: clamp(1.9rem, 5vh, 2.9rem); margin-bottom: 0.75rem; }
+    .capa-client-logo img { height: clamp(56px, 9vh, 88px); width: auto; max-width: min(420px, 80vw); object-fit: contain; display: block; }
+    #capa h1 { font-size: clamp(2.1rem, 5.5vh, 3.15rem); margin-bottom: 0.75rem; }
     #capa h1 em { font-style: normal; color: #ffe8e8; }
     .capa-badge {
       display: inline-block; margin-top: 1.15rem; padding: 0.5rem 1.15rem; border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.45); font-size: 0.82rem; font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.45); font-size: 0.85rem; font-weight: 600;
       letter-spacing: 0.06em; text-transform: uppercase; background: rgba(255,255,255,0.12);
     }
-    .slide-hint { margin-top: 1.5rem; font-size: 0.88rem; color: rgba(255,255,255,0.5); }
+    .slide-hint { margin-top: 1.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.5); }
 
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; margin-top: 0.95rem; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.95rem; }
-    .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.65rem; margin-top: 0.95rem; }
-    .card { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.22); border-radius: 16px; padding: 0.95rem 1.1rem; }
-    .card-num { font-family: Outfit; font-size: 0.82rem; font-weight: 800; color: #ffe0e0; margin-bottom: 0.3rem; }
-    .card h3 { font-size: 1.02rem; margin-bottom: 0.3rem; }
-    .card p { font-size: 0.92rem; color: var(--muted); line-height: 1.45; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; margin-top: 0.9rem; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-top: 0.9rem; }
+    .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.55rem; margin-top: 0.9rem; }
+    .card { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.22); border-radius: 16px; padding: 0.9rem 1rem; }
+    .card-num { font-family: Outfit; font-size: 0.8rem; font-weight: 800; color: #ffe0e0; margin-bottom: 0.3rem; }
+    .card h3 { font-size: 0.98rem; margin-bottom: 0.3rem; }
+    .card p { font-size: 0.88rem; color: var(--muted); line-height: 1.45; }
 
-    .ticket-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-    .ticket-chip {
-      padding: 0.55rem 0.85rem; border-radius: 999px;
-      background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.3);
-      font-family: Outfit; font-weight: 700; font-size: clamp(0.85rem, 1.6vh, 1rem); color: #fff;
+    .case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; margin-top: 0.85rem; }
+    .case-card { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); border-radius: 16px; overflow: hidden; }
+    .case-visual {
+      min-height: 118px; padding: 0.85rem; display: flex; flex-direction: column; justify-content: center; gap: 0.35rem;
+      background: linear-gradient(160deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06));
+      border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 0.78rem; color: var(--muted);
     }
-    .ticket-chip span { font-weight: 500; opacity: 0.75; font-size: 0.78rem; margin-left: 0.25rem; }
-
-    .mix-row { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 0.85rem; }
-    .mix-chip {
-      flex: 1; min-width: 110px; text-align: center; padding: 0.7rem 0.75rem;
-      border-radius: 14px; background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.28);
+    .case-visual strong { font-family: Outfit; font-size: 0.92rem; color: #fff; display: block; }
+    .case-meta { padding: 0.85rem 0.95rem 1rem; }
+    .case-meta .tag {
+      display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #ffe0e0; margin-bottom: 0.35rem;
     }
-    .mix-chip strong { display: block; font-family: Outfit; font-size: 1.15rem; font-weight: 800; color: #fff; line-height: 1.15; margin-bottom: 0.2rem; }
-    .mix-chip span { font-size: 0.78rem; color: var(--muted); }
+    .case-meta h3 { font-size: 1rem; margin-bottom: 0.3rem; }
+    .case-meta p { font-size: 0.86rem; color: var(--muted); line-height: 1.45; }
 
     .list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; }
     .list li { font-size: 0.95rem; color: var(--muted); padding-left: 1.35rem; position: relative; }
     .list li::before { content: "✓"; position: absolute; left: 0; color: #fff; font-weight: 700; }
-    .list.excluded li::before { content: "·"; color: rgba(255,255,255,0.45); }
+    .list.excluded li::before { content: "—"; color: rgba(255,255,255,0.45); }
 
-    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-top: 0.95rem; }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-top: 0.9rem; }
     .flow-step {
-      flex: 1; min-width: 100px; text-align: center; padding: 0.8rem 0.55rem;
+      flex: 1; min-width: 110px; text-align: center; padding: 0.8rem 0.55rem;
       border-radius: 14px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
     }
-    .flow-step .icon { font-family: Outfit; font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 0.2rem; }
     .flow-step strong { display: block; font-family: Outfit; font-size: 0.92rem; margin-bottom: 0.15rem; }
     .flow-step span { font-size: 0.78rem; color: var(--muted); }
     .flow-arrow { color: rgba(255,255,255,0.35); font-size: 1.05rem; flex-shrink: 0; }
 
-    .plans-stack { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0.75rem; margin-top: 0.85rem; }
-    .plan {
-      border-radius: 18px; padding: 1.1rem 1.15rem;
-      border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.12);
-    }
+    .plans { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 0.9rem; margin-top: 0.9rem; }
+    .plan { border-radius: 18px; padding: 1.15rem 1.2rem; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); }
     .plan.featured { border-color: #fff; background: rgba(255,255,255,0.22); box-shadow: 0 8px 32px rgba(80,0,0,0.2); }
-    .plan-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #ffe8e8; margin-bottom: 0.3rem; }
-    .plan h3 { font-size: 1.05rem; margin-bottom: 0.2rem; }
-    .plan-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.4rem; }
-    .plan-price { font-family: Outfit; font-size: clamp(1.9rem, 4vh, 2.4rem); font-weight: 800; line-height: 1; margin: 0.3rem 0; }
-    .plan-price small { font-size: 0.95rem; font-weight: 600; opacity: 0.85; }
-    .plan-line {
-      display: flex; justify-content: space-between; gap: 0.75rem;
-      font-size: 0.88rem; color: var(--muted); padding: 0.35rem 0;
-      border-bottom: 1px solid rgba(255,255,255,0.12);
-    }
-    .plan-line strong { color: #fff; font-family: Outfit; white-space: nowrap; }
-    .plan ul { list-style: none; margin-top: 0.55rem; }
-    .plan ul li { font-size: 0.86rem; color: var(--muted); padding-left: 1.15rem; position: relative; margin-bottom: 0.35rem; }
-    .plan ul li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; color: #fff; }
+    .plan-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #ffe8e8; margin-bottom: 0.35rem; }
+    .plan h3 { font-size: 1.15rem; margin-bottom: 0.2rem; }
+    .plan-sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.65rem; }
+    .plan-price { font-family: Outfit; font-size: 2.4rem; font-weight: 800; line-height: 1; }
+    .plan-price small { font-size: 1rem; font-weight: 600; color: var(--muted); }
+    .plan-total { font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; }
+    .plan ul { list-style: none; margin-top: 0.7rem; }
+    .plan ul li { font-size: 0.9rem; color: var(--muted); padding: 0.22rem 0 0.22rem 1rem; position: relative; }
+    .plan ul li::before { content: "·"; position: absolute; left: 0; color: #fff; font-weight: 700; }
 
     .cta-box {
-      margin-top: 0.85rem; padding: 0.9rem 1.05rem; border-radius: 14px;
-      border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.1);
+      margin-top: 1rem; padding: 1rem 1.2rem; border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.14);
     }
-    .cta-box h3 { font-size: 1rem; margin-bottom: 0.3rem; }
-    .cta-box p { font-size: 0.9rem; color: var(--muted); }
-
-    #cases { justify-content: flex-start; padding-top: clamp(2rem, 3.5vh, 2.75rem); }
-    #cases .inner { max-width: 1100px; max-height: calc(100vh - 5.5rem); overflow-y: auto; scrollbar-width: thin; }
-    #cases h2 { font-size: clamp(1.5rem, 3.6vh, 2.1rem); }
-    .grid-cases-crm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; margin-top: 0.65rem; }
-    .case-crm {
-      border-radius: 12px; overflow: hidden;
-      background: rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.22);
-      display: flex; flex-direction: column;
-    }
-    .case-crm .case-img-wrap {
-      display: flex; align-items: center; justify-content: center;
-      min-height: clamp(165px, 24vh, 210px);
-      padding: 0.65rem 0.55rem;
-      background: linear-gradient(180deg, #1a0a0c 0%, #0f0608 100%);
-    }
-    .case-crm .case-meta { padding: 0.55rem 0.65rem 0.65rem; flex: 1; }
-    .case-crm h3 { font-size: 0.9rem; margin-bottom: 0.15rem; }
-    .case-crm p { font-size: 0.7rem; color: var(--muted); line-height: 1.38; }
-    .case-crm .tag {
-      display: inline-block; font-size: 0.56rem; font-weight: 700; letter-spacing: 0.08em;
-      text-transform: uppercase; padding: 0.15rem 0.45rem; border-radius: 4px; margin-bottom: 0.3rem;
-    }
-    .case-crm .tag--vendas { background: rgba(59,130,246,0.25); color: #93c5fd; }
-    .case-crm .tag--mkt { background: rgba(34,197,94,0.2); color: #86efac; }
-    .case-crm .tag--seo { background: rgba(251,191,36,0.22); color: #fde68a; }
-
-    .mock-pipe {
-      width: 100%; font-size: 0.58rem;
-      background: #f8fafc; border-radius: 8px; padding: 0.45rem 0.4rem;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-    }
-    .mock-pipe-head {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 0 0.15rem 0.35rem; border-bottom: 1px solid #e2e8f0; margin-bottom: 0.35rem;
-    }
-    .mock-pipe-head strong { color: #0f172a; font-size: 0.64rem; }
-    .mock-pipe-head span { color: #64748b; font-size: 0.52rem; }
-    .mock-pipe-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.28rem; }
-    .mock-pipe-col { background: #f1f5f9; border-radius: 5px; padding: 0.28rem 0.2rem; min-height: 88px; }
-    .mock-pipe-col label {
-      display: block; font-size: 0.48rem; font-weight: 700; color: #64748b;
-      text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.2rem; text-align: center;
-    }
-    .mock-deal {
-      background: #fff; border-radius: 4px; padding: 0.2rem 0.22rem; margin-bottom: 0.18rem;
-      border-left: 2px solid #3b82f6; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
-    }
-    .mock-deal.g { border-left-color: #22c55e; }
-    .mock-deal.o { border-left-color: #f59e0b; }
-    .mock-deal.r { border-left-color: #e31c23; }
-    .mock-deal b { display: block; color: #1e293b; font-size: 0.5rem; line-height: 1.2; }
-    .mock-deal em { font-style: normal; color: #94a3b8; font-size: 0.44rem; }
-
-    .mock-forecast {
-      width: 100%; background: #0f172a; border-radius: 8px; padding: 0.55rem 0.5rem;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.35); color: #e2e8f0; font-size: 0.55rem;
-    }
-    .mock-forecast h4 { font-size: 0.62rem; color: #fff; margin-bottom: 0.4rem; font-family: Outfit, sans-serif; }
-    .fc-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem; gap: 0.4rem; }
-    .fc-bar-wrap { flex: 1; height: 8px; background: #1e293b; border-radius: 4px; overflow: hidden; }
-    .fc-bar { height: 100%; border-radius: 4px; }
-    .fc-bar.bad { width: 92%; background: #ef4444; }
-    .fc-bar.ok { width: 38%; background: #22c55e; }
-    .fc-label { min-width: 72px; font-size: 0.5rem; color: #94a3b8; }
-    .fc-val { min-width: 52px; text-align: right; font-weight: 700; font-size: 0.52rem; }
-    .fc-note { margin-top: 0.4rem; padding-top: 0.35rem; border-top: 1px solid #334155; font-size: 0.48rem; color: #86efac; }
-
-    .mock-seo {
-      width: 100%; background: #fff; border-radius: 8px; padding: 0.5rem;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.35); color: #1e293b; font-size: 0.55rem;
-    }
-    .mock-seo .q {
-      background: #f1f5f9; border-radius: 999px; padding: 0.35rem 0.55rem; margin-bottom: 0.4rem;
-      color: #475569; font-size: 0.52rem;
-    }
-    .mock-seo .hit { margin-bottom: 0.35rem; }
-    .mock-seo .hit strong { display: block; color: #1d4ed8; font-size: 0.58rem; margin-bottom: 0.08rem; }
-    .mock-seo .hit span { color: #64748b; font-size: 0.48rem; line-height: 1.3; }
-    .mock-seo .hit.you strong { color: #15803d; }
-    .mock-seo .you-badge {
-      display: inline-block; background: #dcfce7; color: #166534;
-      font-size: 0.42rem; font-weight: 700; padding: 0.1rem 0.3rem; border-radius: 3px; margin-bottom: 0.15rem;
-    }
-
-
-    .prod-badge {
-      display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; padding: 0.28rem 0.65rem; border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.12);
-      color: #ffe8e8; margin-bottom: 0.55rem;
-    }
-    .prod-badge.rec { border-color: rgba(134,239,172,0.45); color: #bbf7d0; }
-    .deliver-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.85rem; }
-    .deliver-box {
-      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
-      border-radius: 16px; padding: 0.9rem 1rem;
-    }
-    .deliver-box h3 { font-size: 0.98rem; margin-bottom: 0.55rem; }
-    .deliver-box .list { margin-top: 0.35rem; gap: 0.42rem; }
-    .deliver-box .list li { font-size: 0.88rem; }
-    .section-compact .lead { font-size: 0.95rem; }
-    #prod-crm .inner, #prod-se .inner, #prod-reguas .inner, #prod-seo .inner {
-      max-height: calc(100vh - 5rem); overflow-y: auto; scrollbar-width: thin;
-    }
+    .cta-box h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .cta-box p { font-size: 0.92rem; color: var(--muted); }
 
     .deck-footer {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 150;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 0.75rem 1.25rem; background: rgba(107,8,12,0.85); font-size: 0.85rem;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.75rem 1.25rem; background: rgba(107, 8, 12, 0.85);
+      border-top: 1px solid rgba(255,255,255,0.15); font-size: 0.85rem; color: rgba(255,255,255,0.75);
     }
-    .deck-footer .progress-wrap { flex: 1; max-width: 120px; height: 4px; background: rgba(255,255,255,0.2); border-radius: 2px; margin: 0 1rem; overflow: hidden; }
-    .deck-footer .progress-fill { height: 100%; background: #fff; width: 11.11%; transition: width 0.35s var(--ease); }
+    .progress-wrap { flex: 1; max-width: 220px; height: 4px; background: rgba(255,255,255,0.2); border-radius: 2px; margin: 0 1rem; }
+    .progress-fill { height: 100%; background: #fff; border-radius: 2px; width: 14%; transition: width 0.4s var(--ease); }
 
-    @media (max-width: 820px) {
-      .grid-3, .grid-2, .grid-4, .grid-cases-crm, .plans-stack, .deliver-cols { grid-template-columns: 1fr; }
-      .slide-logo { left: 1rem; top: 1rem; }
-      .slide-logo-client { right: 1rem; top: 0.85rem; }
+    @media (max-width: 900px) {
+      .grid-5 { grid-template-columns: repeat(2, 1fr); }
+      .case-grid, .grid-3, .grid-2, .plans { grid-template-columns: 1fr; }
       .nav-arrow--next { right: 1rem; }
+      .slide-logo { left: 1rem; top: 1rem; }
       .flow-arrow { display: none; }
     }
   </style>
 </head>
 <body>
-  <div class="blend-progress"></div>
+  <div class="blend-progress" aria-hidden="true"></div>
+
+  <nav class="nav-dots" aria-label="Slides">
+    <a href="#" data-slide="1" class="active" title="Capa"></a>
+    <a href="#" data-slide="2" title="Cases"></a>
+    <a href="#" data-slide="3" title="Contexto"></a>
+    <a href="#" data-slide="4" title="Entrega"></a>
+    <a href="#" data-slide="5" title="Escopo"></a>
+    <a href="#" data-slide="6" title="Operação"></a>
+    <a href="#" data-slide="7" title="Investimento"></a>
+  </nav>
+
+  <button type="button" class="nav-arrow nav-arrow--prev" id="prevBtn" aria-label="Anterior" disabled>
+    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button type="button" class="nav-arrow nav-arrow--next" id="nextBtn" aria-label="Próximo">
+    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
 
   <template id="v4-logo-tpl">
     <div class="slide-logo" aria-label="V4 Company">
@@ -326,384 +213,226 @@
 
   <template id="client-logo-tpl">
     <div class="slide-logo-client" aria-label="AP Equipamentos">
-      <img src="https://cdn.jsdelivr.net/gh/MarceloFigueiredo23/ap-equipamentos-proposta@main/assets/logo-ap-equipamentos.png" alt="AP Equipamentos" width="168" height="44" />
+      <img src="assets/logo-ap-equipamentos.png" alt="AP Equipamentos" width="168" height="44" />
     </div>
   </template>
 
-  <nav class="nav-dots" aria-label="Slides" id="navDots">
-    <a href="#" data-slide="1" class="active" title="Capa"></a>
-    <a href="#" data-slide="2" title="Cases"></a>
-    <a href="#" data-slide="3" title="Contexto"></a>
-    <a href="#" data-slide="4" title="CRM + Treinamento"></a>
-    <a href="#" data-slide="5" title="Sales Enablement"></a>
-    <a href="#" data-slide="6" title="Réguas CRM"></a>
-    <a href="#" data-slide="7" title="SEO GEO"></a>
-    <a href="#" data-slide="8" title="Escopo"></a>
-    <a href="#" data-slide="9" title="Investimento"></a>
-  </nav>
-  <button type="button" class="nav-arrow nav-arrow--prev" id="prevBtn" aria-label="Anterior" disabled>
-    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
-  </button>
-  <button type="button" class="nav-arrow nav-arrow--next" id="nextBtn" aria-label="Próximo">
-    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
-  </button>
-
   <div class="deck" id="deck">
 
-    <!-- 1 · CAPA -->
     <section id="capa" class="slide-active" data-slide="1">
       <div class="inner">
         <div class="capa-client-logo">
-          <img src="https://cdn.jsdelivr.net/gh/MarceloFigueiredo23/ap-equipamentos-proposta@main/assets/logo-ap-equipamentos.png" alt="AP Equipamentos · 30 anos" width="520" height="148" />
+          <img src="assets/logo-ap-equipamentos.png" alt="AP Equipamentos · 30 anos" width="520" height="148" />
         </div>
-        <h1>Máquina comercial<br /><em>para ticket variável</em></h1>
-        <p class="lead" style="margin:0.75rem auto 0; text-align:center;">
-          Implementação pontual de CRM + treinamento. Operação recorrente com Sales Enablement, réguas de relacionamento e SEO GEO. Processo primeiro. Mídia depois.
+        <h1>EXECUTAR<br /><em>operação digital padrão</em></h1>
+        <p class="lead" style="margin:0.65rem auto 0; text-align:center;">
+          Time dedicado: Account, Gestor de Tráfego, Designer, Social Media e Sales Enablement. Uma operação contínua para gerar demanda e apoiar o comercial da AP.
         </p>
-        <span class="capa-badge">Pontual + Recorrente · Agosto 2026</span>
+        <span class="capa-badge">Recorrente · Agosto 2026</span>
         <p class="slide-hint">Setas ← → · scroll · swipe</p>
       </div>
     </section>
 
-    <!-- 2 · CASES -->
     <section id="cases" data-slide="2">
       <div class="inner glass">
         <p class="eyebrow">Como fica na prática</p>
-        <h2>Funil, forecast e busca<br />no tamanho da AP.</h2>
+        <h2>Mídia, marca e vendas<br />no mesmo ritmo.</h2>
         <div class="gold-line"></div>
-        <p class="lead" style="font-size:0.92rem;">Mocks no contexto de equipamento industrial: ticket de dezenas de mil a dezenas de milhões no mesmo pipeline.</p>
-        <div class="grid-cases-crm">
-          <article class="case-crm">
-            <div class="case-img-wrap">
-              <div class="mock-pipe" role="img" aria-label="Mock pipeline equipamentos">
-                <div class="mock-pipe-head">
-                  <strong>Pipeline · Equipamentos</strong>
-                  <span>evidência de compra</span>
-                </div>
-                <div class="mock-pipe-cols">
-                  <div class="mock-pipe-col">
-                    <label>Qualificado</label>
-                    <div class="mock-deal"><b>Cimento SP</b><em>R$ 480 mil · fit ok</em></div>
-                    <div class="mock-deal o"><b>Mineração MG</b><em>R$ 12 mi · planta</em></div>
-                  </div>
-                  <div class="mock-pipe-col">
-                    <label>Proposta</label>
-                    <div class="mock-deal"><b>Celulose PR</b><em>R$ 1,8 mi entregue</em></div>
-                  </div>
-                  <div class="mock-pipe-col">
-                    <label>Negociação</label>
-                    <div class="mock-deal o"><b>Siderurgia ES</b><em>R$ 45 mi · EPC</em></div>
-                    <div class="mock-deal r"><b>Fertilizantes</b><em>R$ 95 mi · board</em></div>
-                  </div>
-                  <div class="mock-pipe-col">
-                    <label>Commit</label>
-                    <div class="mock-deal g"><b>Papel SC</b><em>R$ 6,2 mi ✓</em></div>
-                  </div>
-                </div>
-              </div>
+        <p class="lead" style="font-size:0.92rem;">Exemplos no contexto industrial B2B da AP: aquisição paga, presença orgânica e apoio ao time comercial.</p>
+        <div class="case-grid">
+          <article class="case-card">
+            <div class="case-visual">
+              <strong>Campanha · Meta / Google</strong>
+              <span>Objetivo: lead qualificado mineração / cimento</span>
+              <span>Criativo + landing + CRM com dono</span>
             </div>
             <div class="case-meta">
-              <span class="tag tag--vendas">CRM Vendas</span>
-              <h3>Pipeline por evidência</h3>
-              <p>Mesmo funil com R$ 480 mil e R$ 95 mi: etapa = decisão do comprador, não tarefa interna de custo.</p>
+              <span class="tag">Gestor de Tráfego</span>
+              <h3>Demanda com critério</h3>
+              <p>Verba com estrutura, teste e otimização. Lead cai com origem e próximo passo claros.</p>
             </div>
           </article>
-
-          <article class="case-crm">
-            <div class="case-img-wrap">
-              <div class="mock-forecast" role="img" aria-label="Mock forecast limpo">
-                <h4>Forecast gerencial</h4>
-                <div class="fc-row">
-                  <span class="fc-label">Pipeline bruto</span>
-                  <div class="fc-bar-wrap"><div class="fc-bar bad"></div></div>
-                  <span class="fc-val" style="color:#fca5a5">inflado</span>
-                </div>
-                <div class="fc-row">
-                  <span class="fc-label">Com evidência</span>
-                  <div class="fc-bar-wrap"><div class="fc-bar ok"></div></div>
-                  <span class="fc-val" style="color:#86efac">commit</span>
-                </div>
-                <div class="fc-note">Só entra no mês o que tem proposta firme + stakeholder mapeado.</div>
-              </div>
+          <article class="case-card">
+            <div class="case-visual">
+              <strong>LinkedIn / Instagram B2B</strong>
+              <span>Calendário: planta, engenharia, cases</span>
+              <span>8 a 12 posts/mês · linha editorial única</span>
             </div>
             <div class="case-meta">
-              <span class="tag tag--vendas">Sales Enablement</span>
-              <h3>Forecast sem miragem</h3>
-              <p>Contrato operacional do CRM: critério de entrada/saída por etapa e probabilidade ponderada só com evidência.</p>
+              <span class="tag">Social + Designer</span>
+              <h3>Marca que sustenta venda</h3>
+              <p>Conteúdo e criativo no mesmo padrão visual. Autoridade antes e depois do anúncio.</p>
             </div>
           </article>
-
-          <article class="case-crm">
-            <div class="case-img-wrap">
-              <div class="mock-seo" role="img" aria-label="Mock SEO industrial">
-                <div class="q">🔍 transportador de correia industrial</div>
-                <div class="hit you">
-                  <div class="you-badge">AP · página-alvo</div>
-                  <strong>Transportadores de correia · AP Equipamentos</strong>
-                  <span>Projetos sob medida para mineração, cimento e celulose. Engenharia + fabricação.</span>
-                </div>
-                <div class="hit">
-                  <strong>Fabricante genérico · concorrente</strong>
-                  <span>Catálogo padrão sem especificação por planta.</span>
-                </div>
-              </div>
+          <article class="case-card">
+            <div class="case-visual">
+              <strong>Playbook comercial</strong>
+              <span>Pitch, proposta e cadência no CRM</span>
+              <span>SE acompanha conversão do funil</span>
             </div>
             <div class="case-meta">
-              <span class="tag tag--seo">SEO GEO</span>
-              <h3>Busca que alimenta o CRM</h3>
-              <p>Quem pesquisa solução industrial encontra a AP. O lead cai num funil com dono, critério e cadência.</p>
+              <span class="tag">Sales Enablement</span>
+              <h3>Marketing que vira receita</h3>
+              <p>Materiais e processo para o time converter lead longo (ticket variável) com rotina.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3 · CONTEXTO -->
     <section id="contexto" data-slide="3">
       <div class="inner glass">
         <p class="eyebrow">Contexto AP</p>
-        <h2>Ticket não é médio.<br />Ticket é espectro.</h2>
+        <h2>Depois do diagnóstico,<br />operar com time completo.</h2>
         <div class="gold-line"></div>
-        <p class="lead">Em engineer-to-order, o mesmo time fecha peça, produto, serviço e EPC. O CRM e o forecast precisam ler essa variação, não forçar um ticket único de PME.</p>
-        <div class="ticket-row">
-          <div class="ticket-chip">R$ 50 mil<span>peça / serviço</span></div>
-          <div class="ticket-chip">R$ 1 mi<span>equipamento</span></div>
-          <div class="ticket-chip">R$ 10 mi<span>projeto</span></div>
-          <div class="ticket-chip">R$ 50 a 100 mi<span>EPC / planta</span></div>
-        </div>
+        <p class="lead">A AP precisa de previsibilidade comercial e presença digital à altura do porte. A visão EXECUTAR padrão coloca mídia, conteúdo, criativo e enablement sob um Account, com ritmo mensal.</p>
         <div class="grid-3">
           <article class="card">
             <div class="card-num">01</div>
-            <h3>Ciclo longo</h3>
-            <p>Meses de engenharia e aprovação. Memória do vendedor não escala forecast.</p>
+            <h3>Gerar demanda</h3>
+            <p>Campanhas pagas alinhadas às verticais e ao ticket espectro da AP.</p>
           </article>
           <article class="card">
             <div class="card-num">02</div>
-            <h3>3 verticais</h3>
-            <p>Equipamentos, produtos e serviços: tickets, conversão e papéis diferentes.</p>
+            <h3>Marca ativa</h3>
+            <p>Social e design constantes: a AP aparece onde o comprador industrial pesquisa e decide.</p>
           </article>
           <article class="card">
             <div class="card-num">03</div>
-            <h3>Previsibilidade</h3>
-            <p>Meta 2026 exige commit com evidência, não pipeline inchado de estimativa.</p>
+            <h3>Vendas equipadas</h3>
+            <p>Sales Enablement amarra marketing e comercial: material, CRM e cadência.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4 · CRM + TREINAMENTO (PONTUAL) -->
-    <section id="prod-crm" data-slide="4">
-      <div class="inner glass section-compact">
-        <span class="prod-badge">Pontual · TER More Pro</span>
-        <p class="eyebrow">Produto 01</p>
-        <h2>CRM Marketing + Vendas<br />+ treinamento comercial</h2>
+    <section id="entrega" data-slide="4">
+      <div class="inner glass">
+        <p class="eyebrow">O que a V4 faz</p>
+        <h2>Cinco papéis,<br />uma operação.</h2>
         <div class="gold-line"></div>
-        <p class="lead">Implementação no Pipedrive (stack atual) e capacitação do time. Entrega pontual: a máquina fica configurada e o time sabe operar.</p>
-        <div class="deliver-cols">
-          <div class="deliver-box">
-            <h3>CRM Marketing + Vendas</h3>
-            <ul class="list">
-              <li>Auditoria e higienização da base (orgs, leads e negócios)</li>
-              <li>Três pipelines: equipamentos, produtos e serviços</li>
-              <li>Etapas por evidência de compra (não tarefa interna)</li>
-              <li>Campos obrigatórios: ownership, origem, valor, stakeholders</li>
-              <li>Critérios de entrada/saída e regras de forecasting</li>
-              <li>Papéis: gerente de conta, especialista técnico, SDR e closer</li>
-              <li>Painéis gerenciais (pipeline, commit, qualidade do CRM)</li>
-              <li>Documentação do contrato operacional do funil</li>
-            </ul>
-          </div>
-          <div class="deliver-box">
-            <h3>Treinamento comercial More Pro</h3>
-            <ul class="list">
-              <li>Workshop de processo comercial com o time de vendas</li>
-              <li>Playbook de qualificação (fit, autoridade, necessidade, timing)</li>
-              <li>Roteiro de passagem de bastão (SAL) e handoff</li>
-              <li>Treinamento prático no CRM: avançar etapa com evidência</li>
-              <li>Simulação de forecast e leitura de painéis</li>
-              <li>Cadência mínima de follow-up pós-proposta</li>
-              <li>Material de apoio (PDF / checklist) para o dia a dia</li>
-              <li>Sessão de dúvidas com gerência comercial</li>
-            </ul>
-          </div>
+        <div class="grid-5">
+          <article class="card">
+            <div class="card-num">AM</div>
+            <h3>Account</h3>
+            <p>Prioriza, alinha e traduz meta em plano mensal. Um ponto de contato.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">GT</div>
+            <h3>Tráfego</h3>
+            <p>Meta e Google: estrutura, budget, teste e otimização por métrica.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">DS</div>
+            <h3>Designer</h3>
+            <p>Criativos para ads e social, com identidade e foco em performance.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">SM</div>
+            <h3>Social</h3>
+            <p>Calendário editorial, publicação e leitura de engajamento.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">SE</div>
+            <h3>Sales Enablement</h3>
+            <p>Materiais, processo no CRM e apoio à conversão do time comercial.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 5 · SALES ENABLEMENT -->
-    <section id="prod-se" data-slide="5">
-      <div class="inner glass section-compact">
-        <span class="prod-badge rec">Recorrente · EXECUTAR</span>
-        <p class="eyebrow">Produto 02</p>
-        <h2>Sales Enablement<br />e acompanhamento comercial</h2>
-        <div class="gold-line"></div>
-        <p class="lead">Rotina mensal para o processo não morrer depois do go-live. O time vende com o mesmo padrão; a gerência enxerga o commit real.</p>
-        <div class="deliver-cols">
-          <div class="deliver-box">
-            <h3>Entregas mensais</h3>
-            <ul class="list">
-              <li>Reunião semanal de pipeline (negócios parados e vencidos)</li>
-              <li>Revisão de forecast do mês (só com evidência)</li>
-              <li>Atualização e evolução de playbooks</li>
-              <li>Coaching de cadência e qualidade de registro no CRM</li>
-              <li>Ajuste de critérios de etapa conforme o uso real</li>
-              <li>Relatório mensal: saúde do funil e gargalos</li>
-            </ul>
-          </div>
-          <div class="deliver-box">
-            <h3>O que isso resolve na AP</h3>
-            <ul class="list">
-              <li>Forecast deixa de misturar estimativa com commit</li>
-              <li>Propostas não ficam paradas sem dono de follow-up</li>
-              <li>Novos vendedores rampam com roteiro, não só com sombra</li>
-              <li>Bruno/Caio acompanham carteira por exceção, não por planilha paralela</li>
-              <li>Ticket de R$ 50 mil e de R$ 100 mi no mesmo processo, com regras claras</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6 · RÉGUAS -->
-    <section id="prod-reguas" data-slide="6">
-      <div class="inner glass section-compact">
-        <span class="prod-badge rec">Recorrente · CRM Marketing</span>
-        <p class="eyebrow">Produto 03</p>
-        <h2>Réguas de relacionamento<br />CRM Marketing</h2>
-        <div class="gold-line"></div>
-        <p class="lead">Sequências ativas no CRM para não deixar lead e proposta esfriarem. Nutre a base enquanto o ciclo longo de engenharia anda.</p>
-        <div class="deliver-cols">
-          <div class="deliver-box">
-            <h3>Entregas mensais</h3>
-            <ul class="list">
-              <li>Operação de réguas de pós-proposta (follow-up estruturado)</li>
-              <li>Régua de nutrição para leads qualificados sem timing</li>
-              <li>Régua de reativação de negócios parados</li>
-              <li>Disparos segmentados por vertical (equip. / produto / serviço)</li>
-              <li>Ajustes de copy, gatilho e timing com base em abertura/resposta</li>
-              <li>Handoff automático para o gerente de conta quando houver resposta</li>
-              <li>Relatório de performance das réguas no mês</li>
-            </ul>
-          </div>
-          <div class="deliver-box">
-            <h3>Como encaixa no ciclo AP</h3>
-            <ul class="list">
-              <li>Contas Tier 3 e 4 recebem cadência sem depender só do vendedor</li>
-              <li>Proposta entregue entra em régua, não em “aguardar retorno”</li>
-              <li>Lead do SEO ou indicação não some no WhatsApp solto</li>
-              <li>CRM Marketing e CRM Vendas falam a mesma língua de etapa</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7 · SEO GEO -->
-    <section id="prod-seo" data-slide="7">
-      <div class="inner glass section-compact">
-        <span class="prod-badge rec">Recorrente · SEO GEO</span>
-        <p class="eyebrow">Produto 04</p>
-        <h2>SEO GEO<br />operação mensal</h2>
-        <div class="gold-line"></div>
-        <p class="lead">Presença orgânica para quem busca solução industrial. O lead chega no CRM já com origem e cai na régua/processo certos.</p>
-        <div class="deliver-cols">
-          <div class="deliver-box">
-            <h3>Entregas mensais</h3>
-            <ul class="list">
-              <li>Mapa de keywords e intenção (informacional × comercial)</li>
-              <li>Clusters por linha: transportadores, elevadores, peças, serviços</li>
-              <li>Otimização on-page das páginas-alvo do site</li>
-              <li>SEO técnico: indexação, velocidade, dados estruturados (Schema)</li>
-              <li>GEO: conteúdo e marca preparados para busca com IA</li>
-              <li>Produção/otimização de páginas pilares e suporte</li>
-              <li>Monitoramento de posições e relatório mensal</li>
-              <li>Integração da origem orgânica no CRM (UTM / formulário)</li>
-            </ul>
-          </div>
-          <div class="deliver-box">
-            <h3>Por que agora (e não mídia)</h3>
-            <ul class="list">
-              <li>AP já tem demanda de busca (equipamento industrial, soluções)</li>
-              <li>Ciclo B2B longo: orgânico + régua sustentam o relacionamento</li>
-              <li>Mídia paga só entra quando o funil não for balde furado</li>
-              <li>SEO GEO alimenta o mesmo processo que o treinamento ensinou</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8 · ESCOPO / FORA -->
-    <section id="escopo" data-slide="8">
+    <section id="escopo" data-slide="5">
       <div class="inner">
         <div class="grid-2">
           <div class="glass">
-            <p class="eyebrow">Ordem de ativação</p>
-            <h2>Como sobe</h2>
+            <p class="eyebrow">Incluso</p>
+            <h2>No escopo V4</h2>
             <div class="gold-line"></div>
             <ul class="list">
-              <li>1. CRM + treinamento (pontual) · go-live do funil</li>
-              <li>2. Sales Enablement · rotina semanal e forecast</li>
-              <li>3. Réguas CRM MKT · cadência ativa na base</li>
-              <li>4. SEO GEO · demanda orgânica alimentando o CRM</li>
-              <li>Kickoff em até 5 dias úteis após aprovação</li>
+              <li>Account Manager dedicado e alinhamento mensal</li>
+              <li>Gestão de mídia paga (Meta Ads e Google Ads)</li>
+              <li>Designer para criativos de ads e redes</li>
+              <li>Social Media: calendário + 8 a 12 posts/mês</li>
+              <li>Sales Enablement: materiais e rotina comercial no CRM</li>
+              <li>Relatório mensal de performance e próximos passos</li>
             </ul>
           </div>
           <div class="glass">
-            <p class="eyebrow">Fora do escopo agora</p>
+            <p class="eyebrow">Fora do escopo</p>
             <h2>Não incluso</h2>
             <div class="gold-line"></div>
             <ul class="list excluded">
-              <li>Gestão de tráfego (Google Ads / Meta)</li>
-              <li>Designer gráfico e produção criativa contínua</li>
-              <li>Social media / conteúdo de rede</li>
-              <li>Licença mensal do CRM (do cliente)</li>
-              <li>SDR alocado full-time (fase 2, se volume pedir)</li>
-              <li>Redesign completo de site</li>
+              <li>Verba de mídia (investimento nas plataformas, conta AP)</li>
+              <li>Produção audiovisual avançada / filmagem em planta</li>
+              <li>Implementação pontual de CRM (pacote TER separado)</li>
+              <li>SEO GEO e réguas avançadas (fora deste pacote)</li>
+              <li>Redesign ou desenvolvimento de site</li>
+              <li>Diagnósticos SABER adicionais</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9 · INVESTIMENTO -->
-    <section id="investimento" data-slide="9">
+    <section id="operacao" data-slide="6">
+      <div class="inner glass">
+        <p class="eyebrow">Como opera</p>
+        <h2>Ciclo mensal,<br />kickoff em até 5 dias.</h2>
+        <div class="gold-line"></div>
+        <div class="flow">
+          <div class="flow-step"><strong>Kickoff</strong><span>Acessos, metas, briefing</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step"><strong>Plano</strong><span>Mídia + editorial + SE</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step"><strong>Execução</strong><span>Ads, posts, criativos</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step"><strong>Enablement</strong><span>Materiais e CRM</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step"><strong>Revisão</strong><span>Relatório e ajuste</span></div>
+        </div>
+        <ul class="list" style="margin-top:1rem">
+          <li>Kickoff em até 5 dias úteis após aprovação</li>
+          <li>Primeiro plano de mídia e calendário social no 15º dia útil</li>
+          <li>Grupo operacional com o squad em dias úteis</li>
+          <li>Account conduz a rotina e a reunião mensal de evolução</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="investimento" data-slide="7">
       <div class="inner glass">
         <p class="eyebrow">Investimento</p>
-        <h2>Pontual e<br />recorrente.</h2>
+        <h2>EXECUTAR padrão<br />em operação contínua.</h2>
         <div class="gold-line"></div>
-        <div class="plans-stack">
+        <div class="plans">
           <article class="plan featured">
-            <div class="plan-label">Pontual · TER</div>
-            <h3>CRM + Treinamento</h3>
-            <p class="plan-sub">One-time · implementação More Pro + capacitação do time</p>
-            <div class="plan-line"><span>CRM Marketing + Vendas + Treinamento comercial More Pro</span><strong>R$ 34.000</strong></div>
-            <div class="plan-price" style="margin-top:0.65rem">R$ 34.000</div>
-            <p class="plan-sub">Até 12× no cartão (conforme condições)</p>
+            <div class="plan-label">EXECUTAR · Recorrente · Recomendado</div>
+            <h3>Operação digital completa</h3>
+            <p class="plan-sub">GT + Account + Designer + Social + Sales Enablement · 12 meses</p>
+            <div class="plan-price">R$ 9.000 <small>/mês</small></div>
+            <p class="plan-total">TCV 12 meses: R$ 108.000</p>
             <ul>
-              <li>Setup dos 3 pipelines e contrato operacional</li>
-              <li>Treinamento More Pro do time comercial</li>
-              <li>Playbooks e painéis iniciais</li>
+              <li>Gestor de Tráfego (Meta e Google)</li>
+              <li>Account Manager dedicado</li>
+              <li>Designer + Social Media</li>
+              <li>Sales Enablement no comercial</li>
             </ul>
           </article>
           <article class="plan">
-            <div class="plan-label">Recorrente · mensal</div>
-            <h3>Operação contínua</h3>
-            <p class="plan-sub">Mantém processo, relacionamento e demanda orgânica</p>
-            <div class="plan-line"><span>Sales Enablement / acompanhamento comercial</span><strong>R$ 5.000</strong></div>
-            <div class="plan-line"><span>Réguas de relacionamento CRM MKT</span><strong>R$ 2.000</strong></div>
-            <div class="plan-line"><span>SEO GEO</span><strong>R$ 5.000</strong></div>
-            <div class="plan-price">R$ 12.000 <small>/mês</small></div>
+            <div class="plan-label">Investimento AP</div>
+            <h3>Verba de mídia</h3>
+            <p class="plan-sub">Conta de vocês · gerida pela V4</p>
             <ul>
-              <li>Rotina de forecast e coaching comercial</li>
-              <li>Réguas ativas no CRM Marketing</li>
-              <li>Operação mensal de SEO GEO</li>
+              <li>Investimento direto nas plataformas</li>
+              <li>Valor definido no kickoff</li>
+              <li>Separado da mensalidade EXECUTAR</li>
+              <li>Escala conforme resultado</li>
             </ul>
           </article>
         </div>
         <div class="cta-box">
           <h3>Próximo passo</h3>
-          <p>Validar entregas por produto com Bruno e Caio no presencial de Campinas (13/08) e confirmar kickoff da implementação pontual.</p>
+          <p>Validar esta visão EXECUTAR no presencial de Campinas. Após aprovação, formalizamos contrato de <strong>12 meses</strong> e agendamos kickoff com o squad completo.</p>
         </div>
       </div>
     </section>
@@ -711,21 +440,21 @@
   </div>
 
   <footer class="deck-footer">
-    <span>AP Equipamentos × V4 · Máquina Comercial</span>
+    <span>AP Equipamentos × V4 · EXECUTAR</span>
     <div class="progress-wrap"><div class="progress-fill" id="progressFill"></div></div>
-    <span id="slideCounter">1 / 9</span>
+    <span id="slideCounter">1 / 7</span>
   </footer>
 
   <script>
   (function () {
     const logoTpl = document.getElementById("v4-logo-tpl");
-    const clientLogoTpl = document.getElementById("client-logo-tpl");
+    const clientTpl = document.getElementById("client-logo-tpl");
     document.querySelectorAll("#deck section").forEach((slide) => {
-      slide.insertBefore(clientLogoTpl.content.cloneNode(true), slide.firstChild);
       slide.insertBefore(logoTpl.content.cloneNode(true), slide.firstChild);
+      slide.insertBefore(clientTpl.content.cloneNode(true), slide.firstChild);
     });
 
-    const TOTAL = 9;
+    const TOTAL = 7;
     let current = 1;
     const slides = Array.from(document.querySelectorAll("#deck section[id]"));
     const navLinks = document.querySelectorAll(".nav-dots a");
